@@ -2,6 +2,8 @@
 
 Fogata nocturna ASCII en **C puro** con **TrueColor (24-bit)** y paleta **Gruvbox Material** (`#282828`), sin dependencias externas ni flags.
 
+![gfire](assets/preview.png)
+
 ## Qué incluye
 
 - Llamas con simulación de calor y degradado real (`cream` → `yellow` → `orange` → `red` → `#282828`).
